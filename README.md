@@ -354,7 +354,7 @@ app/src/main/java/com/example/myapplication/
 ## Authors
 
 - [Giorgos Galatidis](https://github.com/Giorgos453) — giorgos.galatidis@alumnos.upm.es
-- [Murat Kockar](https://github.com/username2) — murat.kockar@alumnos.upm.es
+- [Murat Kockar](https://github.com/Muro68) — murat.kockar@alumnos.upm.es
 
 **Universidad Politécnica de Madrid** — Mobile App Development Course
 **Professor:** Bernardo Tabuenca
